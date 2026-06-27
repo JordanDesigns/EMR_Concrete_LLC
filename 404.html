@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | EMR Concrete LLC</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#c22126" />
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <style>
+    .nf {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      padding: 40px 20px;
+    }
+    .nf .nf-bg { position: absolute; inset: 0; background: url('/assets/img/hero-stamped-walkway.jpg') center/cover; z-index: -2; }
+    .nf::after { content: ""; position: absolute; inset: 0; background: rgba(15,16,20,0.85); z-index: -1; }
+    .nf h1 { font-family: var(--font-head); font-size: clamp(5rem, 18vw, 11rem); line-height: 1; color: var(--red-soft); margin: 0; }
+    .nf h2 { font-family: var(--font-head); text-transform: uppercase; font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 6px 0 14px; }
+    .nf p { color: rgba(255,255,255,0.8); max-width: 460px; margin: 0 auto 28px; }
+    .nf .nf-actions { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+  </style>
+</head>
+<body>
+  <div class="nf">
+    <div class="nf-bg"></div>
+    <div>
+      <h1>404</h1>
+      <h2>This Page Got Paved Over</h2>
+      <p>The page you are looking for is not here. Let's get you back on solid ground.</p>
+      <div class="nf-actions">
+        <a href="/" class="btn btn-primary btn-lg">Back To Home</a>
+        <a href="tel:+14144583203" class="btn btn-ghost btn-lg">Call 414-458-3203</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
